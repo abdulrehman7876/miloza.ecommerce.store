@@ -14,14 +14,23 @@ export default function Layout() {
   const store = useStore();
 
   useEffect(() => {
-    authService.getCurrentUser().then((userData) => {
-      if (userData) {
+    let initialAuthState = true;
+    const unsubscribe = authService.onAuthStateChanged((user) => {
+      const isInitialAuthState = initialAuthState;
+      initialAuthState = false;
+
+      if (user) {
+        const userData = authService.getUserData(user);
         dispatch(logIn(userData));
-        syncAfterLogin(userData, store);
+        if (isInitialAuthState) {
+          syncAfterLogin(userData, store);
+        }
       } else {
         dispatch(logOut());
       }
     });
+
+    return unsubscribe;
   }, [dispatch, store]);
 
   return (
