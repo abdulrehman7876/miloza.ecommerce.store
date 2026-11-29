@@ -3,7 +3,7 @@ import { Link, NavLink } from "react-router-dom";
 import { Heart, ShoppingBag, User, Menu, X } from "lucide-react";
 import { useApp } from "../../hooks/useApp";
 import SearchBar from "../ui/SearchBar";
-import authService from "../../appwrite/auth";
+import authService from "../../firebase/auth";
 import { logOut } from "../../store/authSlice";
 import { useDispatch, useSelector, useStore } from "react-redux";
 import { stopSync } from "../../store/cartSync";

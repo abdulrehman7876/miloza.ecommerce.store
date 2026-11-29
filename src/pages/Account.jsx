@@ -10,7 +10,7 @@ import {
 } from "lucide-react";
 import { logIn, logOut } from "../store/authSlice";
 import { NavLink, Outlet, useNavigate } from "react-router-dom";
-import authService from "../appwrite/auth";
+import authService from "../firebase/auth";
 import { useEffect, useState } from "react";
 import LoadingSkeleton from "../components/ui/LoadingSkeleton";
 import { useApp } from "../hooks/useApp";

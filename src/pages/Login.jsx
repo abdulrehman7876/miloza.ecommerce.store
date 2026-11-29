@@ -1,7 +1,7 @@
 import { Link, useNavigate } from "react-router-dom";
 import { useEffect, useState } from "react";
 import { useApp } from "../hooks/useApp";
-import authService from "../appwrite/auth";
+import authService from "../firebase/auth";
 import { logIn, logOut } from "../store/authSlice";
 import { useDispatch, useSelector, useStore } from "react-redux";
 import { syncAfterLogin, syncAfterRegister } from "../store/cartSync";

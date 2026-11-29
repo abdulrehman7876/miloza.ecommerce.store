@@ -1,4 +1,4 @@
-import service from "../appwrite/config";
+import service from "../firebase/service";
 import { setCart, setWishlist, clearCart, clearWishlist } from "./appSlice";
 
 let activeUserId = null; // saving is on only when this is set

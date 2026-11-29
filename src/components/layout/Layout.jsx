@@ -4,7 +4,7 @@ import Footer from "./Footer";
 import ToastNotification from "../ui/ToastNotification";
 import { useEffect } from "react";
 
-import authService from "../../appwrite/auth";
+import authService from "../../firebase/auth";
 import { logIn, logOut } from "../../store/authSlice";
 import { useDispatch, useStore } from "react-redux";
 import { syncAfterLogin } from "../../store/cartSync";

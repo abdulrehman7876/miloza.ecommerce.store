@@ -8,6 +8,14 @@ const conf = {
   appwriteCollectionWishlistId: String(
     import.meta.env.VITE_APPWRITE_COLLECTION_WISHLIST_ID,
   ),
+
+  firebaseAuthDomain: String(import.meta.env.VITE_authDomain),
+  firebaseProjectId: String(import.meta.env.VITE_projectId),
+  firebaseApiKey: String(import.meta.env.VITE_apiKey),
+  firebaseStorageBucket: String(import.meta.env.VITE_storageBucket),
+  firebaseMessagingSenderId: String(import.meta.env.VITE_messagingSenderId),
+  firebaseAppId: String(import.meta.env.VITE_appId),
+  firebaseMeasurementId: String(import.meta.env.VITE_measurementId),
 };
 
 export default conf;
